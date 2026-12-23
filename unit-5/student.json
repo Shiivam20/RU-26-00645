@@ -1,0 +1,35 @@
+{
+  "name": "Shivam Vishwakarma",
+  "title": "Web Developer | B.Tech CSE Student",
+  "rollNumber": "RU-26-00645",
+  "about": "I am a B.Tech Computer Science and Engineering student at Rungta International Skills University, Bhilai, passionate about designing responsive websites and solving real-world problems with code.",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science & Engineering",
+      "institution": "Rungta International Skills University, Bhilai",
+      "year": "2026"
+    },
+    {
+      "degree": "Higher Secondary (12th)",
+      "institution": "Dashmesh public school",
+      "year": "2024"
+    },
+    {
+      "degree": "Secondary School (10th)",
+      "institution": "Shri sai baba school",
+      "year": "2022"
+    }
+  ],
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Git & GitHub",
+    "Responsive Design"
+  ],
+  "contact": {
+    "email": "shivam.vishwakarma2@rungta.org",
+    "github": "https://github.com/Shiivam20",
+    "githubUsername": "Shiivam20"
+  }
+}
